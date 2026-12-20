@@ -31,3 +31,13 @@ Thumbs.db
 *.log
 
 _redirects.disabled
+
+# Archivos internos del repositorio: documentación de trabajo,
+# scripts de mantenimiento y plantillas (no son material del alumnado)
+CLAUDE.md
+README.md
+KIT_ARRANQUE_*.md
+scripts/
+assets/templates/
+.gitattributes
+.gitignore
