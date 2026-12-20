@@ -113,7 +113,7 @@ function pintar(){
   fuentesDiv.innerHTML='';
   fuentes.forEach(function(f){
     var row=document.createElement('div');row.className='mx-fuente';
-    row.innerHTML='<label>'+f.n+'</label><input type="range" min="0" max="100" step="1" value="'+vals[f.id]+'" data-id="'+f.id+'"><span class="val" id="v-'+f.id+'">'+vals[f.id]+'%</span>';
+    row.innerHTML='<label>'+f.n+'</label><input aria-label="'+f.n+'" type="range" min="0" max="100" step="1" value="'+vals[f.id]+'" data-id="'+f.id+'"><span class="val" id="v-'+f.id+'">'+vals[f.id]+'%</span>';
     fuentesDiv.appendChild(row);
   });
   fuentesDiv.querySelectorAll('input').forEach(function(el){

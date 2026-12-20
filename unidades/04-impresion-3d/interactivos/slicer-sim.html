@@ -52,16 +52,16 @@
     <div class="sl-grid">
       <div class="sl-controles">
         <div class="sl-control">
-          <label>Altura de capa <span class="val" id="v-capa">0,2 mm</span></label>
+          <label for="capa">Altura de capa <span class="val" id="v-capa">0,2 mm</span></label>
           <input type="range" id="capa" min="1" max="3" step="1" value="2">
           <div style="display:flex;justify-content:space-between;font-size:.72rem;color:var(--texto2);font-family:var(--cond)"><span>0,1 (fina)</span><span>0,2 (media)</span><span>0,3 (rápida)</span></div>
         </div>
         <div class="sl-control">
-          <label>Relleno (infill) <span class="val" id="v-rel">25 %</span></label>
+          <label for="rel">Relleno (infill) <span class="val" id="v-rel">25 %</span></label>
           <input type="range" id="rel" min="0" max="100" step="5" value="25">
         </div>
         <div class="sl-control">
-          <label>Patrón <span class="val" id="v-pat">Giroide</span></label>
+          <label for="pat">Patrón <span class="val" id="v-pat">Giroide</span></label>
           <select id="pat" style="font-family:'JetBrains Mono',monospace;padding:6px;border:1.5px solid var(--borde);border-radius:6px;width:100%">
             <option value="rejilla">Rejilla (grid)</option>
             <option value="giroide" selected>Giroide</option>
