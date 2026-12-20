@@ -91,9 +91,9 @@ void loop(){
   else digitalWrite(led, LOW);
 }</div></div>
     <button class="sol-btn">Ver solución</button>
-    <div class="sol-content"><p>Los <strong>pinModes están invertidos</strong>: el LED debería ser OUTPUT (salida) y el botón INPUT_PULLUP (entrada con resistencia interna). Lo correcto:<div class="code">pinMode(led, OUTPUT);
+    <div class="sol-content"><p>Los <strong>pinModes están invertidos</strong>: el LED debería ser OUTPUT (salida) y el botón INPUT_PULLUP (entrada con resistencia interna). Lo correcto:</p><div class="code">pinMode(led, OUTPUT);
 pinMode(boton, INPUT_PULLUP);
-if (digitalRead(boton) == LOW)  // pulsado = LOW con PULLUP</div></p></div>
+if (digitalRead(boton) == LOW)  // pulsado = LOW con PULLUP</div></div>
   </section>
   <section class="seccion"><h2><span class="num">9</span>Diseña el programa</h2>
     <div class="enunciado">Diseña un programa Arduino para una <strong>alarma anti-intrusos</strong>: si un sensor IR detecta movimiento Y la alarma está activada (interruptor), suena un zumbador y parpadea un LED.</div>
