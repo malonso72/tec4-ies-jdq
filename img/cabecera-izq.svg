@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".26">
+<!-- engranaje -->
+<g transform="translate(78 82)">
+<circle r="34"/><circle r="12"/>
+<path d="M-6-34v-12h12v12M-6 34v12h12v-12M-34-6h-12v12h12M34-6h12v12h-12M20.5-28.6l8.5-8.5 8.5 8.5-8.5 8.5M-20.5 28.6l-8.5 8.5-8.5-8.5 8.5-8.5M-28.6-20.5l-8.5-8.5 8.5-8.5 8.5 8.5M28.6 20.5l8.5 8.5-8.5 8.5-8.5-8.5"/>
+</g>
+<!-- pieza isométrica -->
+<g transform="translate(200 70)">
+<path d="M0 0l52 30v60L0 120l-52-30V30z"/>
+<path d="M-52 30L0 60l52-30M0 60v60"/>
+<path d="M-26 45v30M26 45v30" stroke-dasharray="4 5"/>
+</g>
+<!-- vivienda -->
+<g transform="translate(70 160)">
+<path d="M0 30L40 0l40 30M8 24v40h64V24"/>
+<path d="M32 64V44h16v20M14 34h12v10H14zM54 34h12v10H54z"/>
+</g>
+<!-- cotas -->
+<path d="M148 214h104M148 206v16M252 206v16M148 214l8-4M148 214l8 4M252 214l-8-4M252 214l-8 4"/>
+</svg>

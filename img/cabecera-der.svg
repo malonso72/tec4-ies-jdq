@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".26">
+<!-- circuito -->
+<g transform="translate(60 40)">
+<path d="M0 30h30l6-10 10 20 10-20 10 20 10-20 6 10h28"/>
+<rect x="110" y="10" width="44" height="40" rx="3"/>
+<path d="M118 10V0M132 10V0M146 10V0M118 50v10M132 50v10M146 50v10"/>
+<circle cx="0" cy="30" r="4"/><path d="M132 60v24h-60"/><circle cx="72" cy="84" r="4"/>
+</g>
+<!-- brazo robótico -->
+<g transform="translate(70 120)">
+<path d="M0 100h70M10 100V88h50v12"/>
+<path d="M35 88V70"/><circle cx="35" cy="64" r="7"/>
+<path d="M40 59l40-34"/><circle cx="84" cy="22" r="7"/>
+<path d="M90 26l34 22"/>
+<path d="M124 48l10-6M124 48l4 11"/>
+</g>
+<!-- aerogenerador -->
+<g transform="translate(272 110)">
+<path d="M-4 120L-2 6h4l2 114"/><circle r="6"/>
+<path d="M-3-7L-1-58h3l4 51"/><path d="M-3-7L-1-58h3l4 51" transform="rotate(120)"/><path d="M-3-7L-1-58h3l4 51" transform="rotate(240)"/>
+</g>
+</svg>
